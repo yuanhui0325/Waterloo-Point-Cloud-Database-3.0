@@ -1,7 +1,7 @@
 # Waterloo-Point-Cloud-Database-3.0  
 This database was created by Qi Liu (sdqi.liu@gmail.com) and Honglei Su (suhonglei@qdu.edu.cn) from Qingdao University in 2021. We welcome everyone to carry on the test and propose the modification opinion. If you use our database ***************************** (a Google account required) in your paper, please cite our paper:
 
-[1] Qi Liu, Honglei Su, Tianxin Chen, Hui Yuan and Raouf Hamzaoui. A No-reference Bitstream-layer Model for Perceptual Quality Assessment of V-PCC Encoded Point Clouds, submitted to IEEE Transactions on Multimedia.
+[1] Qi Liu, Honglei Su, Tianxin Chen, Hui Yuan and Raouf Hamzaoui. A No-reference Bitstream-layer Model for Perceptual Quality Assessment of V-PCC Encoded Point Clouds, IEEE Transactions on Multimedia, 2022, doi: 10.1109/TMM.2022.3177926.
 
 BibTex:  
 @ARTICLE{9782549,    
